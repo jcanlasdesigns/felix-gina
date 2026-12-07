@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -389,6 +388,112 @@ a {
   max-width: 700px;
 }
 
+/* THEME */
+
+.theme {
+  background: var(--paper2);
+  text-align: center;
+}
+
+.theme .title {
+  margin: 10px auto;
+}
+
+.theme-lead {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.theme-card {
+  max-width: 880px;
+  margin: 40px auto 0;
+  padding: clamp(28px,5vw,52px);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  position: relative;
+}
+
+.theme-card:before,
+.theme-card:after {
+  content: '';
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--gold);
+  pointer-events: none;
+}
+
+.theme-card:before {
+  top: -1px;
+  left: -1px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.theme-card:after {
+  bottom: -1px;
+  right: -1px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.theme-badge {
+  display: inline-block;
+  font-size: .62rem;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--line);
+  padding: 7px 18px;
+  margin-bottom: 20px;
+}
+
+.theme-card h3 {
+  font: 500 clamp(2rem,4vw,3rem) var(--serif);
+  color: var(--ink);
+}
+
+.theme-card p {
+  max-width: 620px;
+  margin: 14px auto 0;
+  color: var(--muted);
+  font-size: .95rem;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+}
+
+.theme-item {
+  padding: 0 8px;
+}
+
+.theme-item strong {
+  display: block;
+  font: 500 1.45rem var(--serif);
+  color: var(--ink);
+}
+
+.theme-item span {
+  display: block;
+  margin-top: 6px;
+  font-size: .78rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.theme-note {
+  margin-top: 30px;
+  font: italic 1.1rem var(--serif);
+  color: #8f7042;
+}
+
 /* INVITATION + MAP */
 
 .invite {
@@ -544,6 +649,20 @@ footer p {
 
   .memory-grid {
     grid-template-columns: repeat(2,1fr);
+  }
+
+  .theme-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .theme-item {
+    padding: 16px 8px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .theme-item:last-child {
+    border-bottom: 0;
   }
 
   .details {
@@ -877,7 +996,85 @@ footer p {
 
     </div>
 
- 
+  </div>
+
+</section>
+
+
+<!-- THEME -->
+
+<section class="theme section" id="theme">
+
+  <div class="container">
+
+    <div class="eyebrow">
+      Dress Code
+    </div>
+
+    <h2 class="title">
+      Our Golden 1950's Theme
+    </h2>
+
+    <div class="rule"></div>
+
+    <p class="theme-lead">
+      Step back in time with us! To celebrate this golden milestone,
+      we invite you to come dressed in the elegant spirit of the
+      <strong>1950's</strong> — an era of timeless charm, classic style,
+      and golden memories.
+    </p>
+
+    <div class="theme-card">
+
+      <div class="theme-badge">
+        Wedding Theme · 1950's
+      </div>
+
+      <h3>
+        A Classic 1950's Celebration
+      </h3>
+
+      <p>
+        Felix and Gina would love for you to join them in
+        recreating the golden elegance of the 1950's.
+        Think classic silhouettes, vintage charm, and
+        golden tones that shine as brightly as their
+        fifty years of love.
+      </p>
+
+      <div class="theme-grid">
+
+        <div class="theme-item">
+          <strong>Ladies</strong>
+          <span>
+            Tea-length or swing dresses, A-line skirts,
+            pearls, gloves, and vintage accessories.
+          </span>
+        </div>
+
+        <div class="theme-item">
+          <strong>Gentlemen</strong>
+          <span>
+            Classic suits, bow ties, fedora hats,
+            and timeless 1950's formalwear.
+          </span>
+        </div>
+
+        <div class="theme-item">
+          <strong>Color Palette</strong>
+          <span>
+            Gold, cream, ivory, soft champagne,
+            and warm vintage tones.
+          </span>
+        </div>
+
+      </div>
+
+      <p class="theme-note">
+        Come dressed to celebrate — the golden way!
+      </p>
+
+    </div>
 
   </div>
 
